@@ -1,0 +1,8 @@
+VertexLitGeneric
+{
+$baseTexture "models\player\vad36saw\billy\TX_BillyHair_Dif"
+$bumpmap "models\player\vad36saw\billy\TX_BillyHair_Nor"
+$alphatest 1
+
+$nocull 1
+}

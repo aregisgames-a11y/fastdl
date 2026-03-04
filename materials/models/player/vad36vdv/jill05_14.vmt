@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/player/vad36vdv/jill05_14"
+	"$halflambert" 1
+	$translucent 1
+
+
+}

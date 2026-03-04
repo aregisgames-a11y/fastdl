@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\player\zombieden\neptune\ramcos\color7"
+	"$nocull" "1"
+}
